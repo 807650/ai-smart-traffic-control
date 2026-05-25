@@ -1,0 +1,13 @@
+<routes>
+    <vType id="car" accel="1.0" decel="4.5" sigma="0.5" length="5" maxSpeed="20"/>
+
+    <route id="left_to_right" edges="left middle right"/>
+    <route id="right_to_left" edges="right middle left"/>
+    <route id="top_to_bottom" edges="top middle bottom"/>
+    <route id="bottom_to_top" edges="bottom middle top"/>
+
+<flow id="flow1" route="left_to_right" begin="0" end="10000" vehsPerHour="100"/>
+<flow id="flow2" route="right_to_left" begin="0" end="10000" vehsPerHour="100"/>
+<flow id="flow3" route="top_to_bottom" begin="0" end="10000" vehsPerHour="100"/>
+<flow id="flow4" route="bottom_to_top" begin="0" end="10000" vehsPerHour="100"/>
+</routes>
